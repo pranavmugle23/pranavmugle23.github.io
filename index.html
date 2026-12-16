@@ -1,419 +1,390 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Pranav Mugle | Portfolio</title>
-  <meta content="Personal portfolio of Pranav Mugle, MBA Candidate specializing in Finance." name="description">
-  <meta content="Pranav Mugle, MBA, Finance, Portfolio" name="keywords">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pranav Mugle — MBA Candidate, Finance</title>
+  <meta name="description" content="Pranav Mugle — MBA candidate at COEP Tech, Pune, specialising in finance. Former structural design engineer. Seeking a financial analysis role.">
+  <meta name="keywords" content="Pranav Mugle, MBA, Finance, Portfolio, COEP, Financial Analysis">
+  <meta name="theme-color" content="#f3efe6">
+  <meta property="og:title" content="Pranav Mugle — MBA Candidate, Finance">
+  <meta property="og:description" content="Finance isn't just about numbers — it's a mindset.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <script>
+    /* set theme before paint to avoid a flash */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('pm-theme'); } catch (e) {}
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
 
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <div class="cursor" aria-hidden="true"></div>
 
-<body class="index-page">
+  <!-- ───────── Header ───────── -->
+  <header class="bar" id="bar">
+    <a class="mark" href="#hero" aria-label="Pranav Mugle — top">P<em>M</em><i>.</i></a>
 
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="profile-img">
-      <img src="assets/img/my-profile-img.jpg" alt="" class="img-fluid rounded-circle">
-    </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <h1 class="sitename">Pranav Mugle</h1>
-    </a>
-
-    <div class="social-links text-center">
-      <a href="https://github.com/pranavmugle23" target="_blank" class="github"><i class="bi bi-github"></i></a>
-      <a href="https://www.linkedin.com/in/pranav-mugle" target="_blank" class="linkedin"><i class="bi bi-linkedin"></i></a>
-      <a href="mailto:psmugle@gmail.com" class="google-plus"><i class="bi bi-envelope"></i></a>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#career"><i class="bi bi-briefcase navicon"></i> Experience</a></li>
-        <li><a href="#teaching"><i class="bi bi-mortarboard navicon"></i> Teaching</a></li>
-        <li><a href="#responsibility"><i class="bi bi-people navicon"></i> Responsibilities</a></li>
-        <li><a href="#skills"><i class="bi bi-bar-chart navicon"></i> Skills</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#about"><span>01</span>About</a>
+      <a href="#journey"><span>02</span>Journey</a>
+      <a href="#experience"><span>03</span>Experience</a>
+      <a href="#credentials"><span>04</span>Credentials</a>
+      <a href="#skills"><span>05</span>Toolkit</a>
+      <a href="#contact"><span>06</span>Contact</a>
     </nav>
 
+    <div class="bar-end">
+      <span class="clock" title="Local time in Pune"><i></i><b id="clock">--:--</b> IST</span>
+      <button class="theme" id="theme" type="button" aria-label="Toggle light and dark theme"><span class="t-light">Light</span><span class="t-dark">Dark</span></button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="sheet"><span>Menu</span></button>
+    </div>
   </header>
 
-  <main class="main">
+  <div class="sheet" id="sheet" aria-hidden="true">
+    <a href="#about"><span>01</span>About</a>
+    <a href="#journey"><span>02</span>Journey</a>
+    <a href="#experience"><span>03</span>Experience</a>
+    <a href="#credentials"><span>04</span>Credentials</a>
+    <a href="#skills"><span>05</span>Toolkit</a>
+    <a href="#contact"><span>06</span>Contact</a>
+  </div>
 
-    <section id="hero" class="hero section dark-background">
-      <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in" class="">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Pranav Mugle</h2>
-        <p>I'm  <span class="typed" data-typed-items="a Finance Enthusiast, an Excel Wizard, a Lawn Tennis Professional">a Finance Enthusiast</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
-      </div>
-    </section>
+  <main>
+    <!-- ───────── Hero ───────── -->
+    <section class="hero" id="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-top mono">
+          <span>MBA Candidate · COEP Tech, Pune</span>
+          <span class="hide-sm">Class of 2027</span>
+        </div>
 
-    <section id="about" class="about section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
-        <p>As an MBA candidate with a focus on finance, I am driven to find and solve complex business problems. I thrive on bringing structure and efficiency to team projects and am currently seeking a challenging role in financial analysis. I believe finance isn't just about numbers—it's a mindset.</p>
-      </div>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <img src="assets/img/my-profile-img.jpg" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 content">
-            <h2>MBA Candidate & Finance Enthusiast.</h2>
-            <p class="fst-italic py-3">Seeking opportunities to apply analytical skills in a dynamic corporate environment.</p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+91 7666748846</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Pune, India 🇮🇳</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>psmugle@gmail.com</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>MBA (Pursuing)</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>College Email:</strong> <span>shivajimp25.mba@coeptech.ac.in</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Portfolio:</strong> <span>pranavmugle23.github.io</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
+        <div class="hero-main">
+          <h1 class="name" aria-label="Pranav Mugle">
+            <span class="line"><span>Pranav</span></span>
+            <span class="line l2"><span><em>Mugle</em><i class="dot">.</i></span></span>
+          </h1>
+
+          <figure class="portrait" data-r>
+            <div class="arch"><img src="assets/img/my-profile-img.jpg" alt="Portrait of Pranav Mugle" width="600" height="600"></div>
+            <figcaption class="mono">Fig. 01 — The author</figcaption>
+          </figure>
+        </div>
+
+        <div class="hero-foot">
+          <p class="roles" data-r>
+            <span class="pre">I’m</span>
+            <span class="roller" id="roller" aria-live="off">
+              <span class="roller-track">
+                <span>a Finance enthusiast</span>
+                <span>an Excel wizard</span>
+                <span>a Lawn tennis professional</span>
+                <span>a Finance enthusiast</span>
+              </span>
+            </span>
+          </p>
+          <p class="seeking mono" data-r style="--d:.1s"><i></i>Seeking a financial analysis role</p>
+          <a class="cue mono" href="#about" data-r style="--d:.2s">Scroll <span></span></a>
         </div>
       </div>
     </section>
 
-    <section id="career" class="resume section light-background">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Work Experience</h2>
-        <p>Professional journey in Engineering and Management.</p>
+    <!-- ───────── About ───────── -->
+    <section class="sec" id="about">
+      <div class="wrap">
+        <div class="rule mono" data-r><span>01 — About</span><span class="hide-sm">MBA Candidate &amp; Finance Enthusiast</span></div>
+
+        <p class="statement" id="statement">As an MBA candidate with a focus on finance, I am driven to find and solve complex business problems. I thrive on bringing structure and efficiency to team projects and am currently seeking a challenging role in financial analysis. <em>I believe finance isn’t just about numbers—it’s a mindset.</em></p>
+
+        <div class="figures">
+          <div class="fig" data-r>
+            <div class="num"><b data-count="99.74" data-dec="2">99.74</b><small>%ile</small></div>
+            <p class="mono">CAT ’24 · Quantitative Aptitude</p>
+          </div>
+          <div class="fig" data-r style="--d:.08s">
+            <div class="num"><b data-count="45">45</b><small>+</small></div>
+            <p class="mono">CAT aspirants mentored</p>
+          </div>
+          <div class="fig" data-r style="--d:.16s">
+            <div class="num"><b data-count="11">11</b></div>
+            <p class="mono">MBA students mentored</p>
+          </div>
+          <div class="fig" data-r style="--d:.24s">
+            <div class="num"><small class="hash">#</small><b>2</b></div>
+            <p class="mono">Inter-NIT Lawn Tennis ’22</p>
+          </div>
+        </div>
+
+        <dl class="facts" data-r>
+          <div><dt class="mono">Degree</dt><dd>MBA (Pursuing)</dd></div>
+          <div><dt class="mono">City</dt><dd>Pune, India 🇮🇳</dd></div>
+          <div><dt class="mono">Email</dt><dd><a href="mailto:psmugle@gmail.com">psmugle@gmail.com</a></dd></div>
+          <div><dt class="mono">College email</dt><dd><a href="mailto:shivajimp25.mba@coeptech.ac.in">shivajimp25.mba@coeptech.ac.in</a></dd></div>
+          <div><dt class="mono">Phone</dt><dd><a href="tel:+917666748846">+91 7666748846</a></dd></div>
+          <div><dt class="mono">Portfolio</dt><dd>pranavmugle23.github.io</dd></div>
+        </dl>
       </div>
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="100">
-            <div class="resume-item">
-              <h4>Structural Design Engineer</h4>
-              <h5>Jul 2023 - Feb 2024</h5>
-              <p><em>DAR Al Handasah Consultants Shair & Partners, Pune</em></p>
-              <ul>
+    </section>
+
+    <!-- ───────── Journey chart ───────── -->
+    <section class="sec" id="journey">
+      <div class="wrap">
+        <div class="rule mono" data-r><span>02 — Journey</span><span class="hide-sm">Hover, tap or use ← → keys</span></div>
+        <h2 class="h2" data-r>A career, <em>charted</em><i class="dot">.</i></h2>
+        <p class="lede" data-r>From a civil engineering desk to a finance classroom. Each point is a milestone — the dashed line is what comes next.</p>
+
+        <div class="chart" id="chart" role="group" aria-label="Interactive timeline of career milestones from 2016 to 2027"></div>
+
+        <div class="detail" id="detail" aria-live="polite">
+          <div class="d-year" id="d-year">2016</div>
+          <div class="d-body">
+            <p class="mono" id="d-tag">—</p>
+            <h3 id="d-title">—</h3>
+            <p id="d-text">—</p>
+          </div>
+          <div class="d-ctrl">
+            <span class="mono" id="d-count">01 / 08</span>
+            <button type="button" id="prev" aria-label="Previous milestone">←</button>
+            <button type="button" id="next" aria-label="Next milestone">→</button>
+          </div>
+        </div>
+        <p class="note mono">Illustrative curve — the shape tells the story, not the scale.</p>
+      </div>
+    </section>
+
+    <!-- ───────── Experience ───────── -->
+    <section class="sec" id="experience">
+      <div class="wrap">
+        <div class="rule mono" data-r><span>03 — Experience</span><span class="hide-sm">Engineering, mentoring, leading</span></div>
+        <h2 class="h2" data-r>The <em>ledger</em> of work<i class="dot">.</i></h2>
+
+        <!-- Work -->
+        <div class="group">
+          <div class="g-label" data-r>
+            <h3>Work</h3>
+            <p>Professional journey in Engineering and Management.</p>
+          </div>
+          <div class="g-list">
+            <details class="entry" open data-r>
+              <summary>
+                <div class="sum-main">
+                  <div class="head"><h4>Structural Design Engineer</h4><span class="leader"></span><time class="mono">Jul 2023 – Feb 2024</time></div>
+                  <p class="org">DAR Al Handasah Consultants Shair &amp; Partners, Pune</p>
+                </div>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <ul class="body">
                 <li>Worked on structural design and analysis of Aramco, PFBF Football Stadiums, and Energy Centre Building.</li>
-                <li>Awarded as the "Best Fresher" for completing courses early and joining the stadium team in just 2 months.</li>
+                <li>Awarded as the “Best Fresher” for completing courses early and joining the stadium team in just 2 months.</li>
                 <li>Managed inter-departmental coordination and material estimations.</li>
               </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Summer Intern</h4>
-              <h5>May 2022 - Jul 2022</h5>
-              <p><em>MHADA, Pune</em></p>
-              <ul>
+            </details>
+            <details class="entry" data-r>
+              <summary>
+                <div class="sum-main">
+                  <div class="head"><h4>Summer Intern</h4><span class="leader"></span><time class="mono">May 2022 – Jul 2022</time></div>
+                  <p class="org">MHADA, Pune</p>
+                </div>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <ul class="body">
                 <li>Managed a team of workers to ensure timely and efficient completion of construction tasks.</li>
                 <li>Conducted estimating and costing, ensuring quality control under the guidance of seniors.</li>
               </ul>
-            </div>
+            </details>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section id="teaching" class="resume section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Teaching Experience</h2>
-        <p>Mentorship and Academic Leadership.</p>
-      </div>
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="100">
-            <div class="resume-item">
-              <h4>Quants Faculty Intern</h4>
-              <h5>Mar 2025 - Aug 2025</h5>
-              <p><em>Catalyst Group, Latur</em></p>
-              <ul>
+        <!-- Teaching -->
+        <div class="group">
+          <div class="g-label" data-r>
+            <h3>Teaching</h3>
+            <p>Mentorship and Academic Leadership.</p>
+          </div>
+          <div class="g-list">
+            <details class="entry" open data-r>
+              <summary>
+                <div class="sum-main">
+                  <div class="head"><h4>Quants Faculty Intern</h4><span class="leader"></span><time class="mono">Mar 2025 – Aug 2025</time></div>
+                  <p class="org">Catalyst Group, Latur</p>
+                </div>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <ul class="body">
                 <li>Mentored 45+ CAT Aspirants in Quantitative Aptitude.</li>
                 <li>Developed strong communication skills through practical teaching experience.</li>
-                <li><strong>Achievement:</strong> Scored 99.74%ile in CAT '24 Quantitative Aptitude.</li>
+                <li><strong>Achievement:</strong> Scored 99.74%ile in CAT ’24 Quantitative Aptitude.</li>
               </ul>
-            </div>
+            </details>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section id="responsibility" class="resume section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Positions of Responsibility</h2>
-      </div>
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="100">
-            <div class="resume-item">
-              <h4>Member - Training and Placement Committee</h4>
-              <h5>Oct 2025 - Present</h5>
-              <p><em>COEP Technological University</em></p>
-              <ul>
-                <li>Establishing corporate partnerships to enhance the department's brand and managing recruitment drives for the MBA batch.</li>
+        <!-- Responsibility -->
+        <div class="group">
+          <div class="g-label" data-r>
+            <h3>Positions of Responsibility</h3>
+            <p>Leading teams, committees and cultural events.</p>
+          </div>
+          <div class="g-list">
+            <details class="entry" open data-r>
+              <summary>
+                <div class="sum-main">
+                  <div class="head"><h4>Member — Training and Placement Committee</h4><span class="leader"></span><time class="mono">Oct 2025 – Present</time></div>
+                  <p class="org">COEP Technological University</p>
+                </div>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <ul class="body">
+                <li>Establishing corporate partnerships to enhance the department’s brand and managing recruitment drives for the MBA batch.</li>
               </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Community Representative</h4>
-              <h5>Oct 2025 - Present</h5>
-              <p><em>COEP Technological University</em></p>
-              <ul>
+            </details>
+            <details class="entry" data-r>
+              <summary>
+                <div class="sum-main">
+                  <div class="head"><h4>Community Representative</h4><span class="leader"></span><time class="mono">Oct 2025 – Present</time></div>
+                  <p class="org">COEP Technological University</p>
+                </div>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <ul class="body">
                 <li>Mentoring 11 students from the MBA department in personality development.</li>
                 <li>Developing strong communication and social skills through various activities.</li>
               </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Lawn Tennis Team Captain</h4>
-              <h5>2020 - 2023</h5>
-              <p><em>VNIT, Nagpur</em></p>
-              <ul>
+            </details>
+            <details class="entry" data-r>
+              <summary>
+                <div class="sum-main">
+                  <div class="head"><h4>Lawn Tennis Team Captain</h4><span class="leader"></span><time class="mono">2020 – 2023</time></div>
+                  <p class="org">VNIT, Nagpur</p>
+                </div>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <ul class="body">
                 <li>Served as Team Leader and represented VNIT at the Inter-NIT Championship.</li>
                 <li>Runner-up Team in Inter-NIT Lawn Tennis Championship (2022).</li>
               </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Event Manager - "Aarohi"</h4>
-              <h5>2019 - 2020</h5>
-              <p><em>VNIT, Nagpur</em></p>
-              <ul>
+            </details>
+            <details class="entry" data-r>
+              <summary>
+                <div class="sum-main">
+                  <div class="head"><h4>Event Manager — “Aarohi”</h4><span class="leader"></span><time class="mono">2019 – 2020</time></div>
+                  <p class="org">VNIT, Nagpur</p>
+                </div>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <ul class="body">
                 <li>Managed logistics and coordination for the biggest cultural event at VNIT.</li>
               </ul>
-            </div>
+            </details>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="skills" class="skills section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Skills</h2>
-        <p>Technical and Business competencies.</p>
-      </div>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row skills-content skills-animation">
-          <div class="col-lg-6">
-            <div class="progress">
-              <span class="skill"><span>Microsoft Excel (Basic to Advanced)</span> <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"><span>Power BI</span> <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"><span>Google Sheets</span> <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
+    <!-- ───────── Credentials ───────── -->
+    <section class="sec" id="credentials">
+      <div class="wrap">
+        <div class="rule mono" data-r><span>04 — Credentials</span><span class="hide-sm">Education, certifications, achievements</span></div>
+        <h2 class="h2" data-r>On <em>the record</em><i class="dot">.</i></h2>
+
+        <div class="cols">
+          <div class="col" data-r>
+            <h3 class="mono col-h">Education</h3>
+            <ul class="rows">
+              <li><div><h4>MBA in General Management</h4><p>COEP Technological University, Pune</p></div><div class="r"><time class="mono">2025 – 2027</time><p>Currently pursuing</p></div></li>
+              <li><div><h4>B.Tech. in Civil Engineering</h4><p>VNIT, Nagpur</p></div><div class="r"><time class="mono">2019 – 2023</time><p>CGPA 7.8 / 10</p></div></li>
+              <li><div><h4>HSC</h4><p>Dayanand Science College, Latur</p></div><div class="r"><time class="mono">2018</time><p>83.02%</p></div></li>
+              <li><div><h4>SSC</h4><p>Keshavraj Vidyalaya, Latur</p></div><div class="r"><time class="mono">2016</time><p>97.8%</p></div></li>
+            </ul>
           </div>
-          <div class="col-lg-6">
-            <div class="progress">
-              <span class="skill"><span>Financial Analysis</span> <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"><span>PowerPoint & Presentation</span> <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-             <div class="progress">
-              <span class="skill"><span>Data-Driven Decision Making</span> <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
+
+          <div class="col" data-r style="--d:.1s">
+            <h3 class="mono col-h">Certifications</h3>
+            <ul class="rows">
+              <li><div><h4>Excel Skills for Business Specialization</h4><p>Macquarie University</p></div><div class="r"><a class="verify mono" href="https://www.coursera.org/account/accomplishments/specialization/TSN3UDT2FZZG" target="_blank" rel="noopener">Verify ↗</a></div></li>
+              <li><div><h4>Project Management: Creating the WBS</h4><p>Coursera Project Network</p></div><div class="r"><a class="verify mono" href="https://www.coursera.org/account/accomplishments/verify/KX9J8S6LQB8P" target="_blank" rel="noopener">Verify ↗</a></div></li>
+            </ul>
+
+            <h3 class="mono col-h gap">Achievements</h3>
+            <ul class="rows">
+              <li><div><h4>Inter-NIT Lawn Tennis Championship</h4><p>Runner-up Team</p></div><div class="r"><time class="mono">2022</time></div></li>
+              <li><div><h4>Inter-Department Lawn Tennis Tournament</h4><p>Winner (IG Sports Tournaments)</p></div><div class="r"><time class="mono">2019</time></div></li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="resume" class="resume section light-background">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Full Resume</h2>
-      </div>
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>MBA in General Management</h4>
-              <h5>2025 - 2027</h5>
-              <p><em>COEP Technological University, Pune</em></p>
-              <p>Currently Pursuing.</p>
-            </div>
-            <div class="resume-item">
-              <h4>B.Tech. in Civil Engineering</h4>
-              <h5>2019 - 2023</h5>
-              <p><em>VNIT, Nagpur</em></p>
-              <p>CGPA: 7.8/10</p>
-            </div>
-             <div class="resume-item">
-              <h4>HSC</h4>
-              <h5>2018</h5>
-              <p><em>Dayanand Science College, Latur</em></p>
-              <p>Percentage: 83.02%</p>
-            </div>
-             <div class="resume-item">
-              <h4>SSC</h4>
-              <h5>2016</h5>
-              <p><em>Keshavraj Vidyalaya, Latur</em></p>
-              <p>Percentage: 97.8%</p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Certifications</h3>
-            
-            <div class="resume-item">
-              <h4>Excel Skills for Business Specialization</h4>
-              <p><em>Macquarie University</em></p>
-              <a href="https://www.coursera.org/account/accomplishments/specialization/TSN3UDT2FZZG" target="_blank" style="text-decoration: none; font-size: 0.9rem; color: #007bff;">
-                Verify Credential <i class="bi bi-box-arrow-up-right" style="font-size: 0.8rem;"></i>
-              </a>
-            </div>
+    <!-- ───────── Skills ───────── -->
+    <section class="sec" id="skills">
+      <div class="wrap">
+        <div class="rule mono" data-r><span>05 — Toolkit</span><span class="hide-sm">Technical and business competencies</span></div>
+        <h2 class="h2" data-r>Tools <em>of the trade</em><i class="dot">.</i></h2>
 
-            <div class="resume-item">
-              <h4>Project Management: Creating the WBS</h4>
-              <p><em>Coursera Project Network</em></p>
-              <a href="https://www.coursera.org/account/accomplishments/verify/KX9J8S6LQB8P" target="_blank" style="text-decoration: none; font-size: 0.9rem; color: #007bff;">
-                Verify Credential <i class="bi bi-box-arrow-up-right" style="font-size: 0.8rem;"></i>
-              </a>
-            </div>
-            <h3 class="resume-title">Achievements</h3>
-             <div class="resume-item">
-              <h4>Inter NIT Lawn Tennis Championship</h4>
-              <h5>2022</h5>
-              <p>Runner-up Team</p>
-            </div>
-            <div class="resume-item">
-              <h4>Inter-Department Lawn Tennis Tournament</h4>
-              <h5>2019</h5>
-              <p>Winner (IG Sports Tournaments)</p>
-            </div>
-          </div>
-        </div>
+        <ul class="skills" id="skill-list">
+          <li style="--v:95"><span class="s-n">Microsoft Excel <small>Basic to Advanced</small></span><span class="s-bar"><i></i></span><b class="mono">95</b></li>
+          <li style="--v:90"><span class="s-n">PowerPoint &amp; Presentation</span><span class="s-bar"><i></i></span><b class="mono">90</b></li>
+          <li style="--v:85"><span class="s-n">Google Sheets</span><span class="s-bar"><i></i></span><b class="mono">85</b></li>
+          <li style="--v:85"><span class="s-n">Data-Driven Decision Making</span><span class="s-bar"><i></i></span><b class="mono">85</b></li>
+          <li style="--v:80"><span class="s-n">Power BI</span><span class="s-bar"><i></i></span><b class="mono">80</b></li>
+          <li style="--v:75"><span class="s-n">Financial Analysis</span><span class="s-bar"><i></i></span><b class="mono">75</b></li>
+        </ul>
       </div>
     </section>
 
-    <section id="contact" class="contact section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Feel free to reach out for collaborations or inquiries.</p>
-      </div>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4">
-          <div class="col-lg-5">
-            <div class="info-wrap">
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h3>Address</h3>
-                  <p>Karve Nagar, Pune, India</p>
-                </div>
-              </div>
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-                <i class="bi bi-telephone flex-shrink-0"></i>
-                <div>
-                  <h3>Call Me</h3>
-                  <p>+91 7666748846</p>
-                </div>
-              </div>
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h3>Email Me</h3>
-                  <p>psmugle@gmail.com<br>shivajimp25.mba@coeptech.ac.in</p>
-                </div>
-              </div>
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121059.0471115609!2d73.79292685308442!3d18.524598599502376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67461101%3A0x828d43bf9d9ee126!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1709639854003!5m2!1sen!2sin" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
+    <!-- ───────── Contact ───────── -->
+    <section class="sec contact" id="contact">
+      <div class="wrap">
+        <div class="rule mono" data-r><span>06 — Contact</span><span class="hide-sm">Balance carried forward →</span></div>
+        <h2 class="h2 big" data-r>Let’s talk <em>numbers</em><i class="dot">.</i></h2>
+        <p class="lede" data-r>Feel free to reach out for collaborations or inquiries.</p>
+
+        <a class="mail" href="mailto:psmugle@gmail.com" data-r>psmugle@gmail.com</a>
+
+        <div class="contact-grid">
+          <div class="c-info" data-r>
+            <div><h3 class="mono">Call</h3><p><a href="tel:+917666748846">+91 7666748846</a></p></div>
+            <div><h3 class="mono">College email</h3><p><a href="mailto:shivajimp25.mba@coeptech.ac.in">shivajimp25.mba@coeptech.ac.in</a></p></div>
+            <div><h3 class="mono">Address</h3><p>Karve Nagar, Pune, India</p></div>
+            <div><h3 class="mono">Elsewhere</h3><p class="links"><a href="https://github.com/pranavmugle23" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/pranav-mugle" target="_blank" rel="noopener">LinkedIn ↗</a></p></div>
           </div>
 
-          <div class="col-lg-7">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-              <div class="row gy-4">
-                <div class="col-md-6">
-                  <label for="name-field" class="pb-2">Your Name</label>
-                  <input type="text" name="name" id="name-field" class="form-control" required="">
-                </div>
-                <div class="col-md-6">
-                  <label for="email-field" class="pb-2">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email-field" required="">
-                </div>
-                <div class="col-md-12">
-                  <label for="subject-field" class="pb-2">Subject</label>
-                  <input type="text" class="form-control" name="subject" id="subject-field" required="">
-                </div>
-                <div class="col-md-12">
-                  <label for="message-field" class="pb-2">Message</label>
-                  <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
-                </div>
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-                  <button type="submit">Send Message</button>
-                </div>
-              </div>
-            </form>
-          </div>
+          <form class="form" id="form" data-r style="--d:.1s" novalidate>
+            <label><span class="mono">Your name</span><input type="text" id="f-name" autocomplete="name" required></label>
+            <label><span class="mono">Your email</span><input type="email" id="f-email" autocomplete="email" required></label>
+            <label><span class="mono">Subject</span><input type="text" id="f-subject" required></label>
+            <label><span class="mono">Message</span><textarea id="f-msg" rows="4" required></textarea></label>
+            <div class="f-foot">
+              <button type="submit" class="btn">Send message <span>→</span></button>
+              <p class="mono f-note" id="f-note">Opens your email app, addressed to Pranav.</p>
+            </div>
+          </form>
         </div>
       </div>
     </section>
-
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Pranav Mugle</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="credits">
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-      </div>
+  <footer class="foot">
+    <div class="wrap">
+      <span class="mono">© <span id="yr">2026</span> Pranav Mugle</span>
+      <span class="mono hide-sm">Pune · <span id="clock2">--:--</span> IST</span>
+      <a class="mono" href="#hero">Back to top ↑</a>
     </div>
   </footer>
 
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-  <div id="preloader"></div>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
-
 </body>
 </html>
