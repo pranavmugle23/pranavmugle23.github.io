@@ -174,20 +174,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @keyframes fadeup { from { opacity: 0; transform: translateY(20px); } }
 
 /* ───────── Sections ───────── */
-.sec { padding-block: clamp(80px, 12vw, 190px) 0; position: relative; }
-.sec:last-of-type { padding-bottom: clamp(80px, 10vw, 150px); }
-.rule { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--ink); padding-top: .9rem; margin-bottom: clamp(2rem, 5vw, 4.5rem); }
+.sec { padding-block: clamp(56px, 7.5vw, 112px) 0; position: relative; }
+.sec:last-of-type { padding-bottom: clamp(56px, 7vw, 100px); }
+.rule { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--ink); padding-top: .9rem; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
 .rule span:last-child { color: var(--muted); }
-.h2 { font: 400 clamp(2.7rem, 7.2vw, 7rem)/.95 var(--serif); letter-spacing: -.03em; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.h2 { font: 400 clamp(2.5rem, 6vw, 5.6rem)/.95 var(--serif); letter-spacing: -.03em; margin-bottom: clamp(1.25rem, 2.2vw, 2rem); }
 .h2 em { font-style: italic; }
-.lede { max-width: 46ch; color: var(--muted); font-size: 1.05rem; margin-bottom: clamp(2rem, 5vw, 4rem); }
+.lede { max-width: 46ch; color: var(--muted); font-size: 1.05rem; margin-bottom: clamp(1.25rem, 3vw, 2.25rem); }
 
 /* reveal on scroll */
 .js [data-r] { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--ease) var(--d, 0s), transform .9s var(--ease) var(--d, 0s); }
 .js [data-r].in { opacity: 1; transform: none; }
 
 /* About */
-.statement { font: 400 clamp(1.7rem, 3.5vw, 3.35rem)/1.18 var(--serif); letter-spacing: -.015em; max-width: 26em; margin-bottom: clamp(3rem, 7vw, 6rem); }
+.statement { font: 400 clamp(1.7rem, 3.5vw, 3.35rem)/1.18 var(--serif); letter-spacing: -.015em; max-width: 26em; margin-bottom: clamp(2rem, 4.5vw, 3.5rem); }
 .statement .w { transition: color .35s, opacity .35s; }
 .js .statement .w { color: var(--faint); }
 .js .statement .w.on { color: var(--ink); }
@@ -203,7 +203,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .fig .num small.hash { font: italic 400 .45em/1 var(--serif); color: var(--accent); letter-spacing: 0; text-transform: none; }
 .fig p { color: var(--muted); margin-top: .9rem; }
 
-.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 2rem; margin-top: clamp(2.5rem, 5vw, 4rem); border-top: 1px solid var(--line); }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 2rem; margin-top: clamp(1.5rem, 3vw, 2.5rem); border-top: 1px solid var(--line); }
 .facts > div { padding: 1.1rem 0; border-bottom: 1px solid var(--line); min-width: 0; }
 .facts dt { color: var(--muted); margin-bottom: .35rem; }
 .facts dd { overflow-wrap: anywhere; }
@@ -211,7 +211,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .facts a:hover { background-size: 100% 1px; }
 
 /* Journey */
-.chart { position: relative; width: 100%; height: clamp(250px, 34vw, 380px); margin-top: .5rem; user-select: none; -webkit-user-select: none; }
+.chart { position: relative; width: 100%; height: clamp(230px, 28vw, 330px); margin-top: 0; user-select: none; -webkit-user-select: none; }
 .chart svg { width: 100%; height: 100%; overflow: visible; display: block; color: var(--ink); }
 .chart text { font: 400 11px var(--mono); letter-spacing: .06em; fill: var(--muted); transition: fill .3s; }
 .chart text.on { fill: var(--ink); }
@@ -244,7 +244,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .detail {
   display: grid; grid-template-columns: minmax(120px, 22%) 1fr auto; gap: 1.5rem 3rem; align-items: start;
-  border-top: 1px solid var(--ink); margin-top: 1.5rem; padding-top: 1.75rem; min-height: 14rem;
+  border-top: 1px solid var(--ink); margin-top: 1rem; padding-top: 1.5rem; min-height: 11.5rem;
 }
 .d-year { font: 400 clamp(3.5rem, 8vw, 8rem)/.85 var(--serif); letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
 .d-body { max-width: 52ch; }
@@ -257,17 +257,17 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .d-ctrl .mono { margin-right: .6rem; }
 .d-ctrl button { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; font-size: 1.05rem; transition: background .3s, color .3s, border-color .3s; }
 .d-ctrl button:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-.note { color: var(--muted); margin-top: 1.5rem; opacity: .8; }
+.note { color: var(--muted); margin-top: .75rem; opacity: .8; }
 
 /* Experience */
-.group { display: grid; grid-template-columns: minmax(180px, 3fr) 9fr; gap: 1.5rem 3rem; margin-top: clamp(2rem, 5vw, 4.5rem); }
+.group { display: grid; grid-template-columns: minmax(180px, 3fr) 9fr; gap: 1.5rem 3rem; margin-top: clamp(1.5rem, 3vw, 2.5rem); }
 .group:first-of-type { margin-top: 0; }
 .g-label { align-self: start; position: sticky; top: 96px; }
 .g-label h3 { font: italic 400 clamp(1.8rem, 3vw, 2.6rem)/1.05 var(--serif); letter-spacing: -.015em; margin-bottom: .6rem; }
 .g-label p { color: var(--muted); font-size: .92rem; max-width: 24ch; }
 .entry { border-top: 1px solid var(--line); }
 .g-list .entry:last-child { border-bottom: 1px solid var(--line); }
-.entry summary { list-style: none; display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: center; padding: 1.5rem 0; cursor: pointer; }
+.entry summary { list-style: none; display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: center; padding: 1.15rem 0; cursor: pointer; }
 .entry summary::-webkit-details-marker { display: none; }
 .head { display: flex; align-items: baseline; gap: 1rem; }
 .head h4 { font: 400 clamp(1.45rem, 2.5vw, 2.15rem)/1.12 var(--serif); letter-spacing: -.012em; transition: font-style .2s; }
@@ -281,7 +281,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .entry summary:hover .plus { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 .entry[open] .plus::after { transform: translate(-50%, -50%) rotate(0); }
 .entry[open] .plus { transform: rotate(180deg); }
-.body { padding: 0 3.5rem 1.9rem 0; max-width: 62ch; color: color-mix(in srgb, var(--ink) 82%, var(--bg)); animation: drop .6s var(--ease) both; }
+.body { padding: 0 3.5rem 1.4rem 0; max-width: 62ch; color: color-mix(in srgb, var(--ink) 82%, var(--bg)); animation: drop .6s var(--ease) both; }
 .body li { position: relative; padding-left: 1.6rem; margin-top: .55rem; }
 .body li::before { content: ""; position: absolute; left: 0; top: .8em; width: .8rem; height: 1px; background: var(--accent); }
 .body strong { font-weight: 500; color: var(--ink); }
@@ -290,8 +290,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* Credentials */
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem clamp(2rem, 6vw, 7rem); }
 .col-h { color: var(--muted); border-bottom: 1px solid var(--ink); padding-bottom: .8rem; }
-.col-h.gap { margin-top: clamp(2.5rem, 5vw, 4rem); }
-.rows li { display: flex; justify-content: space-between; gap: 1.5rem; padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
+.col-h.gap { margin-top: clamp(1.75rem, 3vw, 2.5rem); }
+.rows li { display: flex; justify-content: space-between; gap: 1.5rem; padding: .95rem 0; border-bottom: 1px solid var(--line); }
 .rows h4 { font: 400 clamp(1.25rem, 1.9vw, 1.6rem)/1.15 var(--serif); letter-spacing: -.01em; }
 .rows p { color: var(--muted); font-size: .92rem; margin-top: .2rem; }
 .rows .r { text-align: right; flex-shrink: 0; }
@@ -301,7 +301,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* Skills */
 .skills { border-top: 1px solid var(--line); }
-.skills li { display: grid; grid-template-columns: minmax(180px, 4fr) 6fr 3rem; gap: 1.5rem; align-items: center; padding: 1.35rem 0; border-bottom: 1px solid var(--line); }
+.skills li { display: grid; grid-template-columns: minmax(180px, 4fr) 6fr 3rem; gap: 1.5rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--line); }
 .s-n { font: 400 clamp(1.3rem, 2.2vw, 1.9rem)/1.15 var(--serif); letter-spacing: -.01em; }
 .s-n small { display: block; font: 400 .72rem/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-top: .2rem; }
 .s-bar { position: relative; height: 1px; background: var(--faint); }
@@ -312,9 +312,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .skills b { font-weight: 400; text-align: right; color: var(--muted); }
 
 /* Contact */
-.big { font-size: clamp(3rem, 9.5vw, 10rem); line-height: .9; }
+.big { font-size: clamp(2.8rem, 8vw, 8rem); line-height: .9; }
 .mail {
-  display: inline-block; font: 400 clamp(1.9rem, 6.6vw, 6.4rem)/1.1 var(--serif); letter-spacing: -.03em; margin-bottom: clamp(3rem, 7vw, 6rem);
+  display: inline-block; font: 400 clamp(1.9rem, 6.6vw, 6.4rem)/1.1 var(--serif); letter-spacing: -.03em; margin-bottom: clamp(2rem, 4.5vw, 3.5rem);
   background: linear-gradient(var(--accent), var(--accent)) 0 100% / 100% 2px no-repeat; padding-bottom: .1em; transition: background-size .6s var(--ease), color .3s, font-style .2s;
   overflow-wrap: anywhere;
 }
